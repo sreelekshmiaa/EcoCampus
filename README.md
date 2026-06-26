@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.png" width="100%">
+</p>
+
 # 🌱 EcoCampus
 
 **Interactive sustainability dashboard for educational institutions.**
