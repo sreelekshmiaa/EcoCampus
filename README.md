@@ -32,14 +32,12 @@ EcoCampus/
 ├── dashbord.png
 ├── requirements.txt
 └── README.md
+
 🚀 Installation
-git clone https://github.com/yourusername/EcoCampus.git
-
 cd EcoCampus
-
 pip install -r requirements.txt
-
 streamlit run app.py
+
 📊 Dashboard Preview
 
 ![Dashboard](dashbord.png)
