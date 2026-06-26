@@ -10,52 +10,94 @@
 
 EcoCampus is a web-based sustainability analytics platform designed to help educational institutions monitor and visualize key environmental metrics. It combines a Streamlit web application with a Power BI dashboard to present sustainability data in a simple and interactive way.
 
-✨ Features
-📊 Interactive Dashboard
-⚡ Electricity Usage Monitoring
-💧 Water Consumption Analysis
-♻️ Waste Generation & Recycling Tracking
-🌳 Tree Plantation Monitoring
-👥 Student Participation Analytics
-💡 Sustainability Insights
-🛠 Tech Stack
-Python
-Streamlit
-Power BI
-Pandas
-Excel
-GitHub
-📂 Project Structure
+It enables users to analyze:
+
+- ⚡ Electricity Usage
+- 💧 Water Consumption
+- ♻️ Waste Generation
+- 🔄 Waste Recycling
+- 🌳 Tree Plantation
+- 👨‍🎓 Student Participation
+
+---
+
+## ✨ Features
+
+- 📊 Interactive Power BI Dashboard
+- 🌐 Streamlit Web Interface
+- 📈 KPI Cards
+- 📂 Dataset Viewer
+- 💡 Sustainability Insights
+- 📱 Responsive UI
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Python | Backend |
+| Streamlit | Web App |
+| Power BI | Dashboard |
+| Pandas | Data Analysis |
+| Excel | Dataset |
+
+---
+
+## 📸 Dashboard Preview
+
+<p align="center">
+<img src="dashbord.png" width="90%">
+</p>
+
+---
+
+## 📂 Project Structure
+
+```
 EcoCampus/
+│
 ├── app.py
 ├── 1_Dataset.xlsx
 ├── dashbord.png
+├── banner.png
 ├── requirements.txt
 └── README.md
+```
 
-🚀 Installation
+---
+
+## 🚀 Installation
+
+```bash
+
 cd EcoCampus
+
 pip install -r requirements.txt
+
 streamlit run app.py
+```
 
-📊 Dashboard Preview
+---
 
-![Dashboard](dashbord.png)
-📈 Future Enhancements
-AI-powered sustainability recommendations
-Real-time IoT sensor integration
-Carbon footprint estimation
-User authentication
-Cloud database integration
+## 🔮 Future Enhancements
 
-👩‍💻 Developer
-Developed by: Sreelekshmi AA
+- AI Sustainability Recommendations
+- Carbon Footprint Prediction
+- User Authentication
+- Cloud Database Integration
+- Real-time Analytics
 
-Programme:
+---
+
+## 👩‍💻 Developer
+
+**Sreelekshmi A A**
+
 BCA Artificial Intelligence & Data Science
 
-College:
 Asian School of Business, Trivandrum
+
 
 
 
