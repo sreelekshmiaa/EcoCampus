@@ -213,7 +213,7 @@ elif page == "📈 Dashboard":
     with col2:
         st.markdown(f"""
         <div class='metric-card'>
-            <div class='metric-value'>⚡ {df["Electricity_kWh"].sum()//1000}K</div>
+           <div class='metric-value'>⚡ {round(df["Electricity_kWh"].sum()/1000)}K</div>
             <div class='metric-label'>Total Electricity</div>
         </div>
         """, unsafe_allow_html=True)
