@@ -1,4 +1,5 @@
 import streamlit as st
+
 import pandas as pd
 
 st.set_page_config(
@@ -11,9 +12,22 @@ st.set_page_config(
 # ---------------- CSS ----------------
 st.markdown("""
 <style>
-/* Hide Streamlit black header */
+/* Keep Streamlit header so sidebar toggle works */
 header[data-testid="stHeader"] {
-    display: none;
+    background: transparent !important;
+    height: 3rem !important;
+}
+
+/* Hide only Streamlit decoration line */
+[data-testid="stDecoration"] {
+    display: none !important;
+}
+
+/* Keep sidebar open button visible */
+[data-testid="stSidebarCollapsedControl"],
+[data-testid="collapsedControl"] {
+    display: flex !important;
+    visibility: visible !important;
 }
 
 /* Main app background */
@@ -35,16 +49,20 @@ html, body, div, p, span, label, h1, h2, h3, h4 {
 }
 
 /* Sidebar */
-[data-testid="stSidebar"] {
-    background: linear-gradient(180deg, #eee7ff 0%, #d9ccff 100%);
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #eee7ff 0%, #d9ccff 100%) !important;
     border-right: 1px solid #c5b7f0;
+}
+
+section[data-testid="stSidebar"] > div {
+    background: linear-gradient(180deg, #eee7ff 0%, #d9ccff 100%) !important;
 }
 
 [data-testid="stSidebar"] * {
     color: black !important;
     font-weight: 600;
 }
-
+            
 /* Main title */
 .main-title {
     text-align: center;
