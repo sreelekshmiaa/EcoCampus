@@ -140,7 +140,7 @@ st.sidebar.markdown("""
 
 page = st.sidebar.radio(
     "",
-    ["🏠 Home", "📊 Dataset", "📈 Dashboard", "💡 Insights"]
+    ["Home", "Dataset", "Dashboard", "Insights"]
 )
 
 st.sidebar.markdown("<br><br><br><hr>", unsafe_allow_html=True)
