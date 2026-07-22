@@ -155,7 +155,7 @@ st.markdown(
 
 # ---------------- HOME PAGE ----------------
 if page == " Home":
-    st.markdown("<div class='section-title'>🏠 Project Overview</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'> Project Overview</div>", unsafe_allow_html=True)
 
     st.markdown("""
     <div class='info-card'>
@@ -193,7 +193,7 @@ if page == " Home":
 
 # ---------------- DATASET PAGE ----------------
 elif page == " Dataset":
-    st.markdown("<div class='section-title'>📊 Sustainability Dataset</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'> Sustainability Dataset</div>", unsafe_allow_html=True)
 
     st.dataframe(df, use_container_width=True, height=420)
 
@@ -204,7 +204,7 @@ elif page == " Dataset":
 
 # ---------------- DASHBOARD PAGE ----------------
 elif page == " Dashboard":
-    st.markdown("<div class='section-title'>📈 Power BI Dashboard Preview</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'> Power BI Dashboard Preview</div>", unsafe_allow_html=True)
 
     col1, col2 = st.columns([4, 1])
 
@@ -242,7 +242,7 @@ elif page == " Dashboard":
 
 # ---------------- INSIGHTS PAGE ----------------
 elif page == " Insights":
-    st.markdown("<div class='section-title'>💡 Insights & Recommendations</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'> Insights & Recommendations</div>", unsafe_allow_html=True)
 
     col1, col2 = st.columns(2)
 
