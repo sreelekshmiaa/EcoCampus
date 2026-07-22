@@ -140,7 +140,7 @@ st.sidebar.markdown("""
 
 page = st.sidebar.radio(
     "",
-    ["Home", "Dataset", "Dashboard", "Insights"]
+    ["🏠 Home", "📊 Dataset", "📈 Dashboard", "💡 Insights"]
 )
 
 st.sidebar.markdown("<br><br><br><hr>", unsafe_allow_html=True)
@@ -155,7 +155,7 @@ st.markdown(
 
 # ---------------- HOME PAGE ----------------
 if page == "🏠 Home":
-    st.markdown("<div class='section-title'> Project Overview</div>", unsafe_allow_html=True)
+    st.markdown("<div class='section-title'>🏠 Project Overview</div>", unsafe_allow_html=True)
 
     st.markdown("""
     <div class='info-card'>
@@ -192,8 +192,8 @@ if page == "🏠 Home":
         """, unsafe_allow_html=True)
 
 # ---------------- DATASET PAGE ----------------
-elif page == "Dataset":
-    st.markdown("<div class='section-title'> Sustainability Dataset</div>", unsafe_allow_html=True)
+elif page == "📊 Dataset":
+    st.markdown("<div class='section-title'>📊 Sustainability Dataset</div>", unsafe_allow_html=True)
 
     st.dataframe(df, use_container_width=True, height=420)
 
@@ -203,8 +203,8 @@ elif page == "Dataset":
     st.dataframe(df.describe(), use_container_width=True)
 
 # ---------------- DASHBOARD PAGE ----------------
-elif page == "Dashboard":
-    st.markdown("<div class='section-title'> Power BI Dashboard Preview</div>", unsafe_allow_html=True)
+elif page == "📈 Dashboard":
+    st.markdown("<div class='section-title'>📈 Power BI Dashboard Preview</div>", unsafe_allow_html=True)
 
     col1, col2 = st.columns([4, 1])
 
@@ -241,8 +241,8 @@ elif page == "Dashboard":
         """, unsafe_allow_html=True)
 
 # ---------------- INSIGHTS PAGE ----------------
-elif page == "Insights":
-    st.markdown("<div class='section-title'> Insights & Recommendations</div>", unsafe_allow_html=True)
+elif page == "💡 Insights":
+    st.markdown("<div class='section-title'>💡 Insights & Recommendations</div>", unsafe_allow_html=True)
 
     col1, col2 = st.columns(2)
 
